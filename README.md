@@ -1,5 +1,9 @@
 # High-Value Users — official API examples | NumDetect
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.** NumDetect has moved to a new API (`https://api.numdetect.com`) and a new product catalog; the product and endpoints shown below no longer exist.
+> See the current official examples at **https://github.com/numdetect** and the API documentation at **https://numdetect.com/docs/**.
+
 Find the records worth reviewing first. Combine high-end device characteristics with recent network activity to return a yes/no potential high-value-user signal for service, membership and campaign prioritization; it is a detection signal, not proof of income or purchase.
 
 This repository covers the **asynchronous, file-based** product `number_high_value_batch`. Submit a file, keep the returned task ID, poll it, then use the result URL after success. It is separate from synchronous `/api/v1/check` and `/api/v1/batch-check` integrations.
